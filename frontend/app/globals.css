@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+:root {
+  --background: #F5EBD8;
+  --foreground: #302019;
+
+  --burgundy: #4A1425;
+  --gold: #C5A05A;
+  --ivory: #F5EBD8;
+  --emerald: #244C3B;
+  --walnut: #302019;
+}
